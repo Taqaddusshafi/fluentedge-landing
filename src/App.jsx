@@ -136,7 +136,7 @@ function App() {
             <div className="footer-bottom">
               <p>© {new Date().getFullYear()} FluentEdge. All rights reserved.</p>
               <p className="footer-credit">
-                Designed & Developed with <span className="heart">❤️</span> by <a href="https://www.affapex.com/" target="_blank" rel="noreferrer">affapex.com</a>
+                Designed & Developed with <span className="heart">❤️</span> by <a href="https://www.affapex.com/" target="_blank" rel="noreferrer">Affapex</a>
               </p>
             </div>
           </div>
